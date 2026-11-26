@@ -4,7 +4,7 @@ Testes de casos extremos e edge cases.
 
 import pytest
 
-from src.fin_classifier import Transaction
+from fin_classifier import Transaction
 
 
 @pytest.mark.integration
@@ -115,21 +115,21 @@ class TestValidation:
 
     def test_text_condition_empty_terms(self):
         """Testa condição de texto sem termos"""
-        from src.fin_classifier import Text
+        from fin_classifier import Text
 
         with pytest.raises(ValueError):
             Text.contains()
 
     def test_amount_between_invalid_range(self):
         """Testa Amount.between com intervalo inválido"""
-        from src.fin_classifier import Amount
+        from fin_classifier import Amount
 
         with pytest.raises(ValueError):
             Amount.between(100, 50)  # min > max
 
     def test_rule_without_condition(self):
         """Testa regra sem condição (deve usar AlwaysTrue)"""
-        from src.fin_classifier import Rule
+        from fin_classifier import Rule
 
         rule = Rule()
         trans = Transaction("Test", 100)

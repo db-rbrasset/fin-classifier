@@ -4,7 +4,7 @@ Testes de integração dos métodos describe().
 
 import pytest
 
-from src.fin_classifier import Amount, Text, Transaction
+from fin_classifier import Amount, Text, Transaction
 
 
 @pytest.mark.integration

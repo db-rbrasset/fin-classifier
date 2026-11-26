@@ -4,7 +4,7 @@ Testes unitários para regras de classificação.
 
 import pytest
 
-from src.fin_classifier import Amount, Rule, Text, Transaction
+from fin_classifier import Amount, Rule, Text, Transaction
 
 
 class TestRuleCreation:

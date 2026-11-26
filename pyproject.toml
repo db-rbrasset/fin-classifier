@@ -7,7 +7,7 @@ packages = ["src/fin_classifier"]
 
 [project]
 name = "fin-classifier"
-version = "0.1.2"
+version = "0.2.0"
 description = "Motor de classificação inteligente de linhas de extrato bancário com suporte a PyOdide"
 readme = "README.md"
 license = {text = "MIT"}
@@ -17,7 +17,7 @@ authors = [
 maintainers = [
     {name = "Thomaz Pougy", email = "thomazpougy@gmail.com"}
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 keywords = ["classifier", "banking", "transactions", "pyodide", "chain-of-rule"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -28,7 +28,9 @@ classifiers = [
     "Natural Language :: Portuguese (Brazilian)",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: Implementation :: CPython",
     "Topic :: Office/Business :: Financial",
     "Topic :: Software Development :: Libraries :: Python Modules",
@@ -110,8 +112,8 @@ exclude = [
 line-length = 120
 indent-width = 4
  
-# Assume Python 3.12
-target-version = "py312"
+# Assume Python 3.11 (mínimo suportado; Pyodide)
+target-version = "py311"
  
 [tool.ruff.lint]
 # Enable Pyflakes (`F`) and a subset of the pycodestyle (`E`)  codes by default.
@@ -172,6 +174,10 @@ unfixable = []
  
 # Allow unused variables when underscore-prefixed.
 dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
+
+[tool.ruff.lint.per-file-ignores]
+# self.error(...) já monta a mensagem com a posição do erro; EM101/EM102 não agregam aqui
+"src/fin_classifier/parser.py" = ["EM101", "EM102"]
  
 [tool.ruff.format]
 # Like Black, use double quotes for strings.
@@ -245,7 +251,7 @@ log_cli_level = "WARNING"
 # ===== CONFIGURAÇÃO DO MYPY =====
 
 [tool.mypy]
-python_version = "3.12"
+python_version = "3.11"
 strict = true
 warn_return_any = true
 warn_unused_configs = true
@@ -269,7 +275,7 @@ ignore_missing_imports = true
 
 [tool.black]
 line-length = 120
-target-version = ["py312"]
+target-version = ["py311"]
 include = '\.pyi?$'
 extend-exclude = '''
 /(

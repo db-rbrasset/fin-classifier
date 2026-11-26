@@ -4,7 +4,7 @@ Testes unitários para condições de valor.
 
 import pytest
 
-from src.fin_classifier import Amount, Transaction
+from fin_classifier import Amount, Transaction
 
 
 class TestAmountComparison:

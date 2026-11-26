@@ -4,7 +4,7 @@ Testes unitários para operadores lógicos de condições.
 
 import pytest
 
-from src.fin_classifier import Amount, Text, Transaction
+from fin_classifier import Amount, Text, Transaction
 
 
 class TestAndOperator:

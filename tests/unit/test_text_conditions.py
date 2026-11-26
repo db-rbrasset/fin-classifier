@@ -4,7 +4,7 @@ Testes unitários para condições de texto.
 
 import pytest
 
-from src.fin_classifier import Text, Transaction
+from fin_classifier import Text, Transaction
 
 
 class TestTextContains:

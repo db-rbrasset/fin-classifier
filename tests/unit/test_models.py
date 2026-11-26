@@ -4,7 +4,7 @@ Testes unitários para modelos de dados.
 
 import pytest
 
-from src.fin_classifier import ClassificationResult, Transaction
+from fin_classifier import ClassificationResult, Transaction
 
 
 class TestTransaction:

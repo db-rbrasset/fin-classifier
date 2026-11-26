@@ -4,7 +4,7 @@ Testes de integração do classificador.
 
 import pytest
 
-from src.fin_classifier import Amount, BaseClassifier, Rule, Text, Transaction
+from fin_classifier import Amount, BaseClassifier, Rule, Text, Transaction
 
 
 @pytest.mark.integration

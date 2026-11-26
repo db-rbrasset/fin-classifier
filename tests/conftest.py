@@ -7,7 +7,7 @@ fixtures compartilhadas entre todos os testes.
 
 import pytest
 
-from src.fin_classifier import Amount, BaseClassifier, ClassificationResult, Rule, Text, Transaction
+from fin_classifier import Amount, BaseClassifier, ClassificationResult, Rule, Text, Transaction
 
 
 # ===== FIXTURES GLOBAIS =====
